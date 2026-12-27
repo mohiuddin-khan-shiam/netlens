@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest an improvement to netlens
+title: "[feat]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the feature and the problem it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: stdlib
+    attributes:
+      label: Zero-dependency fit
+      description: Can this be implemented using only the Go standard library?
+    validations:
+      required: false

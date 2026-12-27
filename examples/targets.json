@@ -1,0 +1,26 @@
+{
+  "defaults": {
+    "timeout_ms": 8000,
+    "tls_warn_days": 30,
+    "tls_crit_days": 7,
+    "http_warn_ms": 1000,
+    "http_crit_ms": 3000,
+    "max_redirects": 5,
+    "concurrency": 4,
+    "dns_types": ["A", "AAAA", "CNAME", "MX", "TXT", "NS"]
+  },
+  "targets": [
+    {
+      "name": "Example Web",
+      "url": "https://example.com",
+      "checks": ["dns", "tls", "http"],
+      "expected_status": 200
+    },
+    {
+      "name": "IANA Domain",
+      "url": "https://www.iana.org",
+      "checks": ["dns", "tls", "http"],
+      "tls_warn_days": 45
+    }
+  ]
+}

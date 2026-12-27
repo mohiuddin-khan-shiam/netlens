@@ -1,0 +1,22 @@
+# Binaries and build artifacts
+/netlens
+/netlens.exe
+/dist/
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test / coverage outputs
+*.test
+*.out
+coverage.txt
+
+# Local env / editor files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
