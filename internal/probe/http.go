@@ -209,7 +209,7 @@ func ProbeHTTP(ctx context.Context, targetURL string, opts HTTPOptions) *HTTPRes
 		res.FinalURL = currentURL
 		res.StatusCode = resp.StatusCode
 		res.Proto = resp.Proto
-		res.BytesRead += n
+		res.BytesRead = n
 
 		loc := resp.Header.Get("Location")
 		if isRedirectStatus(resp.StatusCode) && loc != "" {
